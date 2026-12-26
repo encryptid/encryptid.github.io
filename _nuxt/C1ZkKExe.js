@@ -1,0 +1,1 @@
+import{_ as o,j as c,c as n,o as _,b as r}from"./DqBK7c06.js";const s={},t={id:"loader"};function a(d,l){const e=c("vue-loaders");return _(),n("div",t,[r(e,{name:"pacman",color:"rgb(255, 255, 0)",scale:"1"})])}const p=o(s,[["render",a]]);export{p as _};

@@ -1,0 +1,1 @@
+import{_ as t}from"./WuefqPxU.js";import{_ as n,c as r,o as a,a as s,b as _,w as c,d as m}from"./DqBK7c06.js";const d={};function l(f,e){const o=t;return a(),r("div",null,[e[1]||(e[1]=s("h1",null,"Something went wrong.",-1)),_(o,{to:"/"},{default:c(()=>e[0]||(e[0]=[m("Go back home")])),_:1})])}const p=n(d,[["render",l]]);export{p as default};
